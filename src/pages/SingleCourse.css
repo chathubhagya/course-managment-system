@@ -1,0 +1,127 @@
+/* Page Container */
+.courses-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Arial', sans-serif;
+  background-color: #f8f9fa;
+  min-height: 100vh;
+}
+
+/* Course Title */
+.courses-title {
+  font-size: 32px;
+  color: #004080;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Course Description */
+.course-description {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+/* Learning Steps */
+.learning-steps {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  margin-bottom: 25px;
+}
+
+.learning-steps h3 {
+  color: #004080;
+  margin-bottom: 15px;
+}
+
+.learning-steps ol {
+  padding-left: 20px;
+}
+
+.learning-steps li {
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #555;
+}
+
+/* External Resource Link */
+.courses-page a {
+  color: #004080;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.courses-page a:hover {
+  text-decoration: underline;
+}
+
+/* Quiz Section */
+.quiz-section {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  margin-top: 25px;
+}
+
+.quiz-section h3 {
+  color: #004080;
+  margin-bottom: 15px;
+}
+
+/* Quiz Question */
+.quiz-question {
+  margin-bottom: 20px;
+}
+
+.quiz-question h4 {
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+/* Quiz Options */
+.quiz-option {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.quiz-option input[type="radio"] {
+  margin-right: 10px;
+  accent-color: #004080;
+}
+
+/* Correct / Wrong Answer */
+.correct {
+  color: green;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+.wrong {
+  color: red;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+/* Submit Button */
+.submit-btn {
+  padding: 10px 25px;
+  background-color: #004080;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #0066cc;
+}

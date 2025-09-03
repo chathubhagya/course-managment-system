@@ -1,0 +1,107 @@
+.dashboard-page {
+  margin-top:30px;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Stats Grid */
+.stats-grid {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1;
+  min-width: 150px;
+  padding: 20px;
+  border-radius: 10px;
+  color: white;
+  text-align: center;
+}
+
+.card-blue {
+  background: linear-gradient(135deg, #420202, #121488);
+}
+
+.card-green {
+  background: linear-gradient(135deg, #2624a0, #312601);
+}
+
+.card-red {
+  background: linear-gradient(135deg, #120a44, #420707);
+}
+
+
+/* Course Form */
+.course-form-card {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  margin-bottom: 30px;
+}
+
+.course-form-card form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.course-form-card input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+.course-form-card button {
+  padding: 10px 20px;
+  background-color: #004080;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.course-form-card button:hover {
+  background-color: #0066cc;
+}
+
+/* Courses Table */
+.table-card {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  overflow-x: auto;
+}
+
+.table-card table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table-card th {
+  background-color: #004080;
+  color: white;
+  padding: 12px;
+  text-align: left;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+}
+
+.table-card td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+.table-card tr:hover {
+  background-color: #f1f7ff;
+  transition: background-color 0.3s;
+}
+
+.table-card tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}

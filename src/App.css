@@ -1,0 +1,84 @@
+/* App.css */
+
+/* Full page layout */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+  position: fixed;
+  top: 60px;               /* height of navbar */
+  left: 0;
+  width: 220px;
+  height: calc(100vh - 60px);
+  background-color: #1e3a8a;
+  color: white;
+  padding: 20px;
+  overflow-y: auto;        /* scrollbar if too long */
+  box-sizing: border-box;
+}
+
+/* Main content */
+.main-content {
+  margin-left: 220px;      /* same as sidebar width */
+  padding-top: 80px;        /* same as navbar height */
+  padding: 20px;
+  min-height: calc(100vh - 60px);
+  box-sizing: border-box;
+}
+
+/* Navbar */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  background-color: #0f172a;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  z-index: 1000;
+}
+
+/* Navbar logout button */
+.logout-btn {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background-color: #1e3a8a;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .sidebar {
+    position: relative;
+    width: 100%;
+    height: auto;
+    top: 0;
+  }
+
+  .main-content {
+    margin-left: 0;
+    margin-top: 0;
+  }
+
+  .navbar {
+    position: relative;
+    height: auto;
+    flex-wrap: wrap;
+    padding: 10px;
+  }
+}
